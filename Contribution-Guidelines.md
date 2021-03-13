@@ -98,4 +98,4 @@ You can contribute to the project in various ways:
 
 - When merging your pull request, choose the "**Squash and Merge**" option from the dropdown menu, as shown below.
 
-INSERT_IMAGE
+[[images/squash_and_merge.png]]

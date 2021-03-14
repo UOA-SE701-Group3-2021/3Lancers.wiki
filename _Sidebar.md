@@ -1,1 +1,2 @@
-- [Contribution Guidelines](Contribution-Guidelines)
+- [Contribution Guidelines](/UOA-SE701-Group3-2021/3Lancers/wiki/Contribution-Guidelines)
+- [Meeting Minutes](/UOA-SE701-Group3-2021/3Lancers/wiki/Meeting-Minutes)

@@ -53,3 +53,8 @@ This Code of Conduct applies within all community spaces, and also applies when 
 ## Enforcement
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the SOFTENG 701 course coordinator, Kelly Blincoe, at k.blincoe@auckland.ac.nz. All complaints will be reviewed and investigated promptly and fairly.
 All project leaders are obligated to respect the privacy and security of the reporter of any incident.
+
+## Attribution
+This Code of Conduct is adapted from the Contributor Covenant, version 2.0, available at https://www.contributor-covenant.org/version/2/0/code_of_conduct.html - automatic!.
+Community Impact Guidelines were inspired by Mozilla's code of conduct enforcement ladder.
+For answers to common questions about this code of conduct, see the FAQ at https://www.contributor-covenant.org/faq. Translations are available at https://www.contributor-covenant.org/translations.

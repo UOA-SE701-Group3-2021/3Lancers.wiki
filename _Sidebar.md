@@ -1,3 +1,4 @@
 - [Contribution Guidelines](/UOA-SE701-Group3-2021/3Lancers/wiki/Contribution-Guidelines)
 - [Meeting Minutes](/UOA-SE701-Group3-2021/3Lancers/wiki/Meeting-Minutes)
 - [Code of Conduct](/UOA-SE701-Group3-2021/3Lancers/wiki/Code-of-Conduct)
+- [Team Agreement](/UOA-SE701-Group3-2021/3Lancers/wiki/Team-Agreement)

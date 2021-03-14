@@ -3,3 +3,4 @@
 - [Code of Conduct](/UOA-SE701-Group3-2021/3Lancers/wiki/Code-of-Conduct)
 - [Team Agreement](/UOA-SE701-Group3-2021/3Lancers/wiki/Team-Agreement)
 - [People Contributions](/UOA-SE701-Group3-2021/3Lancers/wiki/People-Contributions)
+- [Design](/UOA-SE701-Group3-2021/3Lancers/wiki/Design/Design)

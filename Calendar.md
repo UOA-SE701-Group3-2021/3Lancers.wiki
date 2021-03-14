@@ -10,3 +10,7 @@ onto the page.
 
 ### Lo-Fi Design
 [[images/Telos_Calendar_Icon_Lofi.png]]
+
+### Hi-Fi Design
+Note that design specifications are on Figma: https://www.figma.com/file/1c8y7ik5mwTmwFZLTqjBM0/Telos-Icon?node-id=0%3A1
+[[images/Telos_Calendar_Icon_Hifi.png]]

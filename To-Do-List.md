@@ -14,8 +14,13 @@ onto the page from the widget drawer.
 Note that design specifications are on Figma: 
 https://www.figma.com/file/ctNHcxhswiv8lh3DprKa0q/Journal-View-(Copy)?node-id=101%3A148
 
+Regular widget:
 [[images/hifi_todo_widget.png]]
+
+Widget on hover:
 [[images/hifi_todo_widget_hover.png]]
+
+Widget on click and drag:
 [[images/hifi_todo_widget_click.png]]
 
 ## Journal View
@@ -38,6 +43,7 @@ This is the To-Do List widget shown on the full-screen dashboard.
 [[images/lofi_todo_fullscreen.png]]
 
 ### Hi-Fi Design
+This design is exactly the same as the journal view, however with an added 'date added' text on each to do list item, to indicate what day the task was added to the list.
 Note that design specifications are on Figma: 
 https://www.figma.com/file/ctNHcxhswiv8lh3DprKa0q/Journal-View-(Copy)?node-id=101%3A148
 

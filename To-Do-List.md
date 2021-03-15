@@ -29,6 +29,8 @@ a page of the journal.
 Note that design specifications are on Figma: 
 https://www.figma.com/file/ctNHcxhswiv8lh3DprKa0q/Journal-View-(Copy)?node-id=101%3A148
 
+[[images/hifi_todo_journal.png]]
+
 ## Fullscreen View
 This is the To-Do List widget shown on the full-screen dashboard.
 
@@ -38,3 +40,5 @@ This is the To-Do List widget shown on the full-screen dashboard.
 ### Hi-Fi Design
 Note that design specifications are on Figma: 
 https://www.figma.com/file/ctNHcxhswiv8lh3DprKa0q/Journal-View-(Copy)?node-id=101%3A148
+
+[[images/hifi_todo_fullscreen.png]]

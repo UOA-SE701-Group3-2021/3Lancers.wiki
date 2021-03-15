@@ -8,11 +8,13 @@ This is used in the journal view to drag the to-do list widget
 onto the page from the widget drawer.
 
 ### Lo-Fi Design
-[[images/lofi_todo_widget.png]]
+[[images/hifi_todo_widget.png]]
 
 ### Hi-Fi Design
 Note that design specifications are on Figma: 
 https://www.figma.com/file/ctNHcxhswiv8lh3DprKa0q/Journal-View-(Copy)?node-id=101%3A148
+
+[[images/lofi_todo_widget.png]]
 
 ## Journal View
 This is the To-Do List widget shown after the user drags the icon onto 

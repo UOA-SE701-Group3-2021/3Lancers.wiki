@@ -12,7 +12,7 @@ onto the page from the widget drawer.
 ### Hi-Fi Design
 Note that design specifications are on Figma: https://www.figma.com/file/ctNHcxhswiv8lh3DprKa0q/Journal-View-(Copy)?node-id=101%3A148
 
-[[![Lofi To Do List - full screen mode](images/lofi_todo_fullscreen)]]
+![Lofi To Do List - full screen mode](images/lofi_todo_fullscreen)
 
 ## Journal View
 This is the widget shown after the user drags the icon onto a page of the journal.

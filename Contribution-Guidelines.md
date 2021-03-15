@@ -4,7 +4,7 @@ Thanks for choosing to contribute to this project, we love to have you on board!
 
 ## Code of Conduct
 
-Any developers contributing to this project must adhere to our [_Code of Conduct_]()
+Any developers contributing to this project must adhere to our [_Code of Conduct_](/UOA-SE701-Group3-2021/3Lancers/wiki/Code-of-Conduct)
 
 ## Development Process
 

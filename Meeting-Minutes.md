@@ -2,6 +2,69 @@
 
 This is a collection of the meeting minutes that happened with _all_ sub-groups.
 
+## 2021-03-15
+
+Present:
+
+- Andrew Huang
+- Benjamin Piper
+- Caelan Murch
+- Carrie Ng
+- Daniel Etzinger
+- Elisa Yansun
+- Harpreet Singh
+- Jack Chamberlain
+- Kyle Hall
+- Kyle Zhou
+- Laura Huijser
+- Mahek Nangia
+- Oliver Chamberlain
+- Rawiri Hohepa
+- Siwei Yang
+
+Absent:
+
+- Evan Zhou
+- Felix Yang
+- Yicheng Sun
+
+### Agenda
+
+- Discuss current issues and progress
+- Discuss any blockers
+- Discuss that we have 7 days until the demo and 10 days until the whole thing is due
+- Discuss group mass coding on Friday for those of us that can make it
+- Discuss work to be done by next meeting (Friday)
+  - Design fully done?
+  - Frontend prototypes done?
+  - Backend APIs done and backend logic/database done. Ready to start integration?
+- Look through wiki and documentation, make sure everything is fine
+
+### Main points covered
+
+- Please welcome Angela Hollings! 🎉 She will be joining us in the Frontend
+- Team agreement: what are the consequences of not following through on deadlines
+  - If the issue deadline has not been met: comment why
+  - If unresponsive for over 24 hours then issue is transferred to someone else
+  - We have already agreed on communication
+    - If they haven’t responded for over 2 days, unassign the person on the issue
+  - If someone is not doing well/doing badly then we can talk to them about that
+  - If you aren’t going to the meeting, please drop a line in the Discord saying so (or on Apollo) (and read the minutes later!)
+- Peer reviews, there is an option saying “I don’t know enough about this person”
+- Contribution guideline: squash merges enforced with protected main
+- Optional group coding sessions (Tuesday and possibly Friday)
+- Keep a spreadsheet of who has done code contribution (including peer reviews and pull requests)
+- **Next meeting Friday 3pm-4pm**
+- **All members present agreed to the Contribution Guidelines**
+
+### Agenda for next meeting
+
+- Hopefully by now we have most of the things done.
+  - **Design:** everything should be done (hopefully done)
+  - **Frontend:** hopefully have the MVP done (with the deadline being on Wednesday)
+  - **Backend:** should have their APIs defined, but preferably implemented
+
+
 ## 2021-03-12
 
 Present:

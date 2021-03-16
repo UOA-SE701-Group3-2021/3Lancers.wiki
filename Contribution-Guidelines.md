@@ -4,7 +4,7 @@ Thanks for choosing to contribute to this project, we love to have you on board!
 
 ## Code of Conduct
 
-Any developers contributing to this project must adhere to our [_Code of Conduct_]()
+Any developers contributing to this project must adhere to our [_Code of Conduct_](/UOA-SE701-Group3-2021/3Lancers/wiki/Code-of-Conduct)
 
 ## Development Process
 
@@ -48,10 +48,12 @@ You can contribute to the project in various ways:
 
 ## Adding a New Feature
 
-- All code or documentation contributions should be related to an existing issue. If one does not exist, you can create a new issue and wait for it to be approved.
-- All code contributions should include associated tests.
-- All code or documentation contributions must be reviewed and approved by at least two other members before merging into the main project repository.
-- All code or documentation contributions must use the fork and pull workflow as outlined below.
+All code contributions must:
+
+- Be related to an existing issue. If one does not exist, you can create a new issue and wait for it to be approved.
+- Include associated tests.
+- Be reviewed and approved by at least two other members before merging into the main project repository.
+- Use the fork and pull workflow as outlined below.
 
 ### Documentation
 
@@ -65,7 +67,7 @@ You can contribute to the project in various ways:
 1. Assign yourself to the related Issue.
 2. fork and clone the main project repository.
 3. Create a new feature branch off master, and give it a descriptive name.
-4. Make your changes in the feature branch in your local clone. If the change is large, consider using a featuer flag and multiple pull requests.
+4. Make your changes in the feature branch in your local clone. If the change is large, consider using a feature flag and multiple pull requests.
 5. While developing, frequently rebase your local repository with the most recent version of the main project repository.
 6. Add associated automated tests.
 7. Run the associated lint program (if any).

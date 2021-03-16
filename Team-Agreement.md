@@ -1,6 +1,9 @@
 # Team Agreement
-Date: xx/03/2021
+
+Last revised: 15/03/2021
+
 Team Name: 3lancers
+
 Team Members: Andy Huang, Benjamin Piper, Caelan Murch, Carrie Ng, Daniel Etzinger, Elisa Yansun, Evan Zhou, Felix Yang, Harpreet Singh, Jack Chamberlain, Kyle Hall, Kyle Zhou, Laura Huijser, Mahek Nangia, Oliver Chamberlain, Rawiri Hohepa, Siwei Yang, Yicheng Sun
 
 ## Communication
@@ -38,9 +41,19 @@ Always remember to record meeting minutes in case some of the group members fail
 * If any member has completed his/her tasks in advance, they should try to help other members in the group who are struggling with their tasks.
 
 ## Conflict Resolution
+
 Any member may privately report conflicts to their group leader, who will discuss the matter with the other group leaders and, if deemed necessary, Kelly Blincoe. If the conflict is related to a group leader, the member may report to another group leader and the matter will be discussed as normal, except without the conflicting leader present. Alternatively, the member may contact Kelly Blincoe directly at k.blincoe@auckland.ac.nz.
 
 Any reporting member will be kept anonymous unless they specify in writing that they wish to be named.
+
+### Consequences of not meeting deadlines
+
+* If the issue deadline has not been met: comment *why*
+* If the person in question is unresponsive for over 24 hours then the issue is transferred to someone else
+* We have already agreed on communication, so:
+  * If they haven’t responded for over 2 days, unassign the person on the issue
+  * If someone is not doing well/doing badly then we can talk to them about that
+  * If someone is not going to a meeting, they must RSVP and then read the minutes later
 
 ## Maintaining the Team Agreement
 * We all agree to follow and maintain this agreement.

@@ -27,3 +27,9 @@ Note that the screen should be scrollable between 0:00AM - 12:00 AM each day, wi
 Design specifications are on Figma: https://www.figma.com/file/zGxNxUKPRjUySehElk9I4f/Untitled?node-id=0%3A1
 
 [[images/Telos_Calendar_Journal_Hifi.png]]
+
+## Fullscreen View
+This is the widget in fullscreen view.
+
+### Lo-Fi Design
+[[images/Telos_Calendar_Fullscreen_Lofi.png]]

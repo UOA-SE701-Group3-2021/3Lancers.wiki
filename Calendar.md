@@ -33,3 +33,9 @@ This is the widget in fullscreen view.
 
 ### Lo-Fi Design
 [[images/Telos_Calendar_Fullscreen_Lofi.png]]
+
+### Hi-Fi Design
+Design specifications are on Figma: https://www.figma.com/file/fF79nIgeYgdcA0J7ZKQZjB/Calendar_Fullscreen?node-id=0%3A1
+Note that the days should be click-able to navigate to the specific journal date (in journal view).
+
+[[images/Telos_Calendar_Fullscreen_Hifi.png]]

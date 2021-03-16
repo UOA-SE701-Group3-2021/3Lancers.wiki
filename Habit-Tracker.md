@@ -5,6 +5,8 @@ This consists of two widgets. The journal view widget is used by the user to rem
 This is used in the journal view to drag the journal view Habit Tracker widget onto the page.
 
 ### Lo-Fi Design
-[[images/LoFi-Habit-Icon.png]]
+
+[[images/LoFi_Habit_Icon.PNG]]
+
 
 

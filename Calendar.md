@@ -21,3 +21,9 @@ This is the widget shown after the user drags the icon on the journal view.
 
 ### Lo-Fi Design
 [[images/Telos_Calendar_Journal_Lofi.png]]
+
+### Hi-Fi Design
+Note that the screen should be scrollable between 0:00AM - 12:00 AM each day, with 9AM-7PM being the default screen.
+Design specifications are on Figma: https://www.figma.com/file/zGxNxUKPRjUySehElk9I4f/Untitled?node-id=0%3A1
+
+[[images/Telos_Calendar_Journal_Hifi.png]]

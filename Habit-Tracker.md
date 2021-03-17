@@ -46,6 +46,12 @@ This is the Habit Tracker widget shown on the full-screen view.
 
 [[images/LoFi-Habit-Fullscreen-View.png.jpg]]
 
+### Hi-Fi Design
+
+Note that design specifications are on [Figma](https://www.figma.com/file/gGwaZtnFzY8vXvV9jg08uU/Hifi-Habit-Fullscreen-View):
+
+
+[[images/HiFi-Habit-Fullscreen-View.PNG]]
 
 
 

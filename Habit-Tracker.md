@@ -31,6 +31,14 @@ The Habit Tracker widget, shown after the user drags the icon onto a page of the
 
 [[images/LoFi-Habit-Journal-View.png]]
 
+### Hi-Fi Design
+
+Note that design specifications are on [Figma](https://www.figma.com/file/XxDJ0oq3u5oOfiTTPaDO56/Hifi-Habit-Journal-View):
+
+
+[[images/HiFi-Habit-Journal-View.PNG]]
+
+
 ## Fullscreen View
 This is the Habit Tracker widget shown on the full-screen view.
 

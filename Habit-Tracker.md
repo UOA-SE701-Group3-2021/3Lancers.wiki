@@ -8,5 +8,13 @@ This is used in the journal view to drag the journal view Habit Tracker widget o
 
 [[images/LoFi_Habit_Icon.PNG]]
 
+## Journal View
+The Habit Tracker widget shown after the user drags the icon onto a page of the journal.
+
+### Lo-Fi Design
+
+[[images/LoFi-Habit-Journal-View.png]]
+
+
 
 

@@ -8,6 +8,22 @@ This is used in the journal view to drag the journal view Habit Tracker widget o
 
 [[images/LoFi_Habit_Icon.PNG]]
 
+### Hi-Fi Design
+
+Note that design specifications are on [Figma](https://www.figma.com/file/RHebUgxYUQJAedYByziXME/Hifi-Habit-Logo):
+
+Regular Icon: 
+
+[[images/HiFi_Habit_Icon.PNG]]
+
+Icon on Hover:
+
+[[images/HiFi_Habit_Icon_Dragging.PNG]]
+
+Icon on Click and Drag:
+
+[[images/HiFi_Habit_Icon_Hovering.PNG]]
+
 ## Journal View
 The Habit Tracker widget, shown after the user drags the icon onto a page of the journal.
 

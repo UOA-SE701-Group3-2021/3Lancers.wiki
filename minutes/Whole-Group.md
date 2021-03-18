@@ -1,6 +1,6 @@
 # Minutes
 
-This is a collection of the meeting minutes that happened with _all_ sub-groups.
+This is a collection of the meeting minutes that happened with the whole group.
 
 ## 2021-03-15
 
@@ -184,7 +184,7 @@ Absent:
 - Discussed the shortlist options
 - Have decided on an **Interactive bullet journal!**
 
-[[images/lucid_spark_journal_ideas.png]]
+[[../images/lucid_spark_journal_ideas.png]]
 
 - We are going to confirm with Kelly if the scope of this is adequate
 - Brainstorming on lucidspark to start developing the interactive bullet journal

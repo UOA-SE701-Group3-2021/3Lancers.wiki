@@ -184,7 +184,7 @@ Absent:
 - Discussed the shortlist options
 - Have decided on an **Interactive bullet journal!**
 
-![images/lucid_spark_journal.png](/UOA-SE701-Group3-2021/3Lancers/wiki/images/lucid_spark_journal.png)
+![images/lucid_spark_journal_ideas.png](/UOA-SE701-Group3-2021/3Lancers/wiki/images/lucid_spark_journal_ideas.png)
 
 - We are going to confirm with Kelly if the scope of this is adequate
 - Brainstorming on lucidspark to start developing the interactive bullet journal

@@ -58,7 +58,7 @@ Absent:
       - Should be able to scroll
 - Sketched final lo-fi designs for the product and it’s widgets on the whiteboard
 
-[[images/whiteboard.png]]
+[[images\/whiteboard.png]]
 
 - Created figma board to create design
 

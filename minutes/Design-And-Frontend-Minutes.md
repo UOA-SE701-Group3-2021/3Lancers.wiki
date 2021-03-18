@@ -53,7 +53,7 @@ As shown on Figma.
 - Calendar page/fullscreen widget: Month view, can pick year/month, and click on date.
   - *Can embed [Google Calendar](https://support.google.com/calendar/41207?hl=en)*
   - *Another option is to use the [FullCalendar API](fullcalendar.io/demos). It supports all views and is well-documented.*
-  - [[images/outlook_calendar.png]]
+  - ![images/outlook_calendar.png](/UOA-SE701-Group3-2021/3Lancers/wiki/images/outlook_calendar.png)
   - This but 2021 style, so an Outlook API?
 - Moved up to Main points covered
 
@@ -82,9 +82,9 @@ As shown on Figma.
 - **Future:** - link to todo items with colour-coordination
 - When creating new habit, say which days of the week to add habit for, and start date + end date
 
-[[images/habit_tracker_inspiration.png]]
+![images/habit_tracker_inspiration.png](/UOA-SE701-Group3-2021/3Lancers/wiki/images/habit_tracker_inspiration.png)
 
-[[images/initial_habit_tracker.png]]
+![images/initial_habit_tracker.png](/UOA-SE701-Group3-2021/3Lancers/wiki/images/initial_habit_tracker.png)
 
 ### Data
 

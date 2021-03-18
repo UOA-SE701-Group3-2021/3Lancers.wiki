@@ -53,6 +53,16 @@ Note that design specifications are on [Figma](https://www.figma.com/file/gGwaZt
 
 [[images/HiFi-Habit-Fullscreen-View.PNG]]
 
+## User Input Menu Design
+This is the menu that the user can use to, input information about the habit they are about to create or edit the information of an existing habit.
+It is opened by clicking on the plus sign on either the Journal or Fullscreen views of the widget.
+
+### Hi-Fi Design
+Note that design specifications are on [Figma](https://www.figma.com/file/CeuUzX9GyXvzPnDtIaUTRD/Habit-User-Input-Menu?node-id=0%3A1):
+
+[[images/Hifi_Habit_Editing_Creation_Menu.PNG]]
+
+
 
 
 

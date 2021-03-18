@@ -58,7 +58,7 @@ Absent:
       - Should be able to scroll
 - Sketched final lo-fi designs for the product and it’s widgets on the whiteboard
 
-[[images\/whiteboard.png]]
+![images/whiteboard.png](/UOA-SE701-Group3-2021/3Lancers/wiki/images/whiteboard.png)
 
 - Created figma board to create design
 

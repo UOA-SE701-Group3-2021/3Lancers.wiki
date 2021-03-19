@@ -2,6 +2,75 @@
 
 This is a collection of the meeting minutes that happened with the whole group.
 
+## 2021-03-19
+
+Present:
+
+- Andrew Huang
+- Angela Hollings
+- Benjamin Piper
+- Carrie Ng
+- Daniel Etzinger
+- Elisa Yansun
+- Evan Zhou
+- Felix Yang
+- Harpreet Singh
+- Jack Chamberlain
+- Kyle Hall
+- Kyle Zhou
+- Laura Huijser
+- Mahek Nangia
+- Oliver Chamberlain
+- Rawiri Hohepa
+- Siwei Yang
+
+Absent:
+
+- Yicheng Sun
+
+### Agenda
+
+- Fix PR/Issue descriptions 
+- Project Demo **(on Monday)**
+  - People (min 1 from each team)
+  - Future work
+- Discuss Contributions
+- Weekend marathon
+
+### Main points covered
+
+- People need to go back to their own issues and pull requests (even if they’re closed) like images, more description and assigning labels. This is how we’re marked.
+- Project Demo is on Monday
+  - Talk about Tech Stack
+  - Demonstration
+  - Overview?
+  - Future work
+  - 4 people presenting, one from each team and 2 from front (presenting 10 minutes total + questions)
+    - Needs preparation and slides
+- The demo is not marked on the presentation skills, but rather on all of the points that you cover
+- Choosing people to present on demo
+  - Backend: Caelan
+  - Frontend: Elisa
+  - Design:  Benjamin
+- People that need to do code contributions:
+  - Benjamin (to work on the widget side-bar using the [figma design](https://www.figma.com/file/ctNHcxhswiv8lh3DprKa0q/Journal-View-(Copy)?node-id=101%3A148))
+  - Caelan some backend stuff?
+  - Daniel (currently employed, will need to look at backend stuff)
+  - Rawiri (hamburger-menu)
+- Please make sure you’ve done a code review
+- Presenters will need to meet up at some point before Monday
+- 7PM Saturday soft-deadline for code
+- By Thursday we need:
+  - Documentation
+    - Wiki
+    - Issues
+    - Pull Requests
+    - READMEs
+
+### Agenda for next meeting
+
+- **Next meeting is sometime Sunday**
+
 ## 2021-03-15
 
 Present:

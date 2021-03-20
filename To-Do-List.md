@@ -40,10 +40,12 @@ The initial hi-fi design:
 
 The updated hi-fi design:
 [[images/new_todo_design.png]]
+
 Modal that pops up when '+' is clicked on the To-Do component:
 [[images/new_todo_modal.png]]
+
 Modal that pops up when the three dots is clicked and migrate is selected on the To-Do component:
-[[images/todo_migrate_modal.png]]
+[[images/todo_migrate_modal]]
 
 ## Fullscreen View
 This is the To-Do List widget shown on the full-screen dashboard.

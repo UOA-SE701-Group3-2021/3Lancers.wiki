@@ -60,7 +60,9 @@ https://www.figma.com/file/ctNHcxhswiv8lh3DprKa0q/Journal-View-(Copy)?node-id=10
 This design has shifted slightly since the original design was made, as requirements surfaced during implementation.
 
 The initial hi-fi design:
+
 [[images/hifi_todo_fullscreen.png]]
 
 The updated hi-fi design:
+
 [[images/new_fullscreen_todo.png]]

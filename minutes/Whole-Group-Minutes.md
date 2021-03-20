@@ -2,6 +2,72 @@
 
 This is a collection of the meeting minutes that happened with the whole group.
 
+## Meeting Minutes
+
+Present: exactly 50%
+
+- Angella Hollings
+- Benjamin Piper
+- Daniel Etzinger
+- Elisa Yansun
+- Harpreet Singh
+- Jack Chamberlain
+- Kyle Hall
+- Rawiri Hohepa
+- Siwei Yang
+
+Absent:
+
+- Andrew Huang
+- Carrie Ng (Happy 21st 🎉)
+- Evan Zhou
+- Felix Yang
+- Kyle Zhou
+- Laura Huijser
+- Mahek Nangia
+- Oliver Chamberlain
+- Yicheng Sun
+
+### Agenda
+
+- Go through current progress of code stuff
+- Go through flow of demo
+- Go through future work
+
+### Main points covered
+
+- Current state of code
+  - Calendar looks done
+  - Habit Tracker not done yet
+  - Carrie will get the To-Do list implemented tomorrow. We could also try pull request off of her fork.
+- Cursor pointer for all click-things and draggable-things!! Need to make an issue
+  - Can re-open this when we find other things that need cursor pointer
+  - Harpreet to make this issue
+- People **need to look over PRs more frequently!** We need to review them quickly.
+- Please **assign yourself to your PRs**, we don’t want to risk you losing marks
+- Demo (10 mins max)
+  - Use current license, but talk about how we’ll update it as we use more 3rd party code
+  - Intro: why we made it and what’s cool about it (1 min)
+  - Tech Stuff (3 minutes)
+  - Demo (2-3 minutes)
+    - Drag and drop
+  - Future work (3 minutes)
+    - We need to make future work issues
+      - Demo can use screenshots of these in slides
+    - See slides for some of the future issues discussed
+- Schedule a practice-run of the demo meeting for **12pm Sunday 21st March**
+
+### Agenda for next meeting
+
+- Finish slides
+- Get as many pull requests reviewed as possible
+- Pull requests reviewed
+- Maybe Maybe get drag and drop up and running
+- Future issues start being put up
+- Practice run + feedback of demo
+- Progress Catchup
+- Discussing next steps
+
 ## 2021-03-19
 
 Present:

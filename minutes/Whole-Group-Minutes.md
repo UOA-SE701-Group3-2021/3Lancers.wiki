@@ -2,6 +2,61 @@
 
 This is a collection of the meeting minutes that happened with the whole group.
 
+## 2021-03-21
+
+Present:
+
+- Angella Hollings
+- Benjamin Piper
+- Daniel Etzinger
+- Elisa Yansun
+- Harpreet Singh
+- Jack Chamberlain
+- Kyle Hall
+- Mahek Nangia
+- Oliver Chamberlain
+- Rawiri Hohepa
+
+Absent:
+
+- Andrew Huang
+- Carrie Ng
+- Evan Zhou
+- Felix Yang
+- Kyle Zhou
+- Laura Huijser
+- Siwei Yang
+- Yicheng Sun
+
+### Agenda
+
+- Practice run + feedback of demo
+- Progress Catchup
+- Discussing next steps
+
+### Main points covered
+
+- Frontend is still waiting on drag ‘n’ drop.
+  - Drag ‘n’ drop is implemented, but the whole journal is a drop target (it needs to be just the page).
+  - Oliver is going to see if more components can be added.
+- Backend should be done by today. Endpoints need to be finished up and documentation needs to get started.
+  - We’ll start integrating right after the demo. Frontend will be using axios.
+- Did demo rehearsal
+  - Should talk about CI in the workflow
+  - Need to correct some information in the backend slides
+  - Need to cut down the intro section to make more room for demonstration
+  - Future work: say: “here are some ideas that we want to add but don’t have enough time for” 
+    - Dashboard of fullscreen widgets
+- Hardcode journal widgets
+- Fix widgets
+- Have a release ready by tonight 11:59PM function freeze
+- Monday meeting to be either early morning or late night
+
+### Agenda for next meeting
+
+- Documentation
+- Integration
+
 ## Meeting Minutes
 
 Present: exactly 50%

@@ -2,6 +2,22 @@
 
 This is a collection of the meeting minutes that happened with the backend sub-group.
 
+## 2021-03-18
+
+### Agenda
+
+- Cleared up confusion on project structure
+- Finalised design for database schema
+- Redefined api endpoints
+
+### Main points covered
+
+Placeholder
+
+### Agenda for next meeting
+
+Placeholder
+
 ## 2021-03-14
 
 ### Agenda

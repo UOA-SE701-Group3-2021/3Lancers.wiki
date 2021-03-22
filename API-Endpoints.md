@@ -70,8 +70,8 @@ Request body:
 
 ``` json
 position: {
-  "row": number,
-  "col": number
+  "row": int,
+  "col": int
 }
 ```
 
@@ -145,8 +145,8 @@ Request body:
 
 ``` json
 position: {
-  "row": number,
-  "col": number
+  "row": int,
+  "col": int
 }
 ```
 

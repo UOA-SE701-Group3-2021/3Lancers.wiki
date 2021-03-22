@@ -15,7 +15,7 @@ The Telos backend server runs on the [Express](https://expressjs.com/) framework
 ![image](https://user-images.githubusercontent.com/49678883/111965297-74555900-8b5a-11eb-802d-cabfa495932f.jpg)
 
 # Testing
-Testing is done using the Jest framework combined with an in-memory MongoDB instance ([mongodb-memory-server](https://github.com/nodkz/mongodb-memory-server)). This allows testing to be done without needing to run a local database instance.
+Testing is done using the [Jest](https://jestjs.io/) framework combined with an in-memory MongoDB instance ([mongodb-memory-server](https://github.com/nodkz/mongodb-memory-server)). This allows testing to be done without needing to run a local database instance.
 
 ## Running tests
 1. Ensure that a local MongoDB instance is _not_ running

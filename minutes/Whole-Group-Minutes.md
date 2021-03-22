@@ -20,6 +20,7 @@ Present:
 Absent:
 
 - Andrew Huang
+- Caelan Murch
 - Carrie Ng
 - Evan Zhou
 - Felix Yang
@@ -75,6 +76,7 @@ Absent:
 
 - Andrew Huang
 - Carrie Ng (Happy 21st 🎉)
+- Caelan Murch
 - Evan Zhou
 - Felix Yang
 - Kyle Zhou
@@ -130,6 +132,7 @@ Present:
 - Andrew Huang
 - Angela Hollings
 - Benjamin Piper
+- Caelan Murch
 - Carrie Ng
 - Daniel Etzinger
 - Elisa Yansun

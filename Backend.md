@@ -39,7 +39,7 @@ afterAll(async () => await dbHelper.closeDb());
 ```
 
 ### Integration tests
-These should check that an API endpoint behaves correctly, by verifying the returned status code and response body. API calls should be made using `axios`. To configure the database, make sure to include:
+These should check that an API endpoint behaves correctly, by verifying the returned status code and response body. To configure the database, make sure to include:
 ``` javascript
 const { MongoMemoryServer } = require('mongodb-memory-server');
 const express = require('express');
@@ -72,4 +72,8 @@ afterAll((done) => {
     done();
   });
 });
+```
+API calls should be made using `axios`, like so:
+``` javascript
+await axios.post(url, body);
 ```

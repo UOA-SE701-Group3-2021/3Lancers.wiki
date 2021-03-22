@@ -1,9 +1,9 @@
-The Telos backend server runs on the Express framework which is based on Node.js. Persistence is handled with a MongoDB implementation through the Mongoose ORM library.
+The Telos backend server runs on the [Express](https://expressjs.com/) framework which is based on [Node.js](https://nodejs.org/en/). Persistence is handled with a [MongoDB](https://www.mongodb.com/) implementation through the [Mongoose](https://mongoosejs.com/) ORM library.
 
 # Prerequisites
-[Node.js](https://nodejs.org/en/): v14.16.0 was used during development
+[Node.js](https://nodejs.org/en/): v14.16.0 was used during development.
 
-[MongoDB](https://www.mongodb.com/): follow the installation and configuration instructions [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/#procedure)
+[MongoDB](https://www.mongodb.com/): follow the installation and configuration instructions [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/#procedure).
 
 # Running the backend
 1. Start a local MongoDB instance ([instructions](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/#procedure))

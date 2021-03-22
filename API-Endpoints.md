@@ -190,3 +190,113 @@ Status codes:
 
 `204 No Content`: widget deleted successfully\
 `400 Bad Request`: invalid request id
+
+# Todo
+
+## Create todo task
+Create new todo task data.\
+Endpoint: `/api/todo`\
+Method: `POST`
+
+Request body:
+| Parameter    | Type   | Description |
+| ------------ | ------ | ----------- |
+| name         | string | name of task |
+| createdDate  | string | date task created (`yyyy-mm-dd`) |
+| dueDate      | string | date task due (`yyyy-mm-dd`) |
+| completed    | bool   | initialise to false |
+
+Response body:
+| Parameter    | Type   | Description |
+| ------------ | ------ | ----------- |
+| name         | string | name of new task |
+| createdDate  | string | date new task created (`yyyy-mm-dd`) |
+| dueDate      | string | date new task due (`yyyy-mm-dd`) |
+| completed    | bool   | is new task completed |
+| _id          | string | implicit database id of new task |
+| __v          | int    | version key |
+
+_Example_:\
+`POST /api/todo`
+
+Request body:
+``` json
+{
+  "name": "task1",
+  "createdDate": "2021-01-01",
+  "dueDate": "2021-01-02",
+  "completed": false
+}
+```
+
+Response:
+
+`201 Created`
+
+``` json
+{
+    "completed": false,
+    "_id": "6058fdff00f89713cc5cefcf",
+    "name": "task1",
+    "createdDate": "2021-01-01T00:00:00.000Z",
+    "dueDate": "2021-01-02T00:00:00.000Z",
+    "__v": 0
+}
+```
+
+Status codes:
+
+`201 Created`: todo task created successfully\
+`400 Bad Request`: invalid request body
+
+## Update todo task
+Update existing todo task.\
+Endpoint: `/api/todo/{id}`\
+Method: `PUT`
+
+Request body:
+| Parameter    | Type   | Description |
+| ------------ | ------ | ----------- |
+| name         | string | name of task |
+| createdDate  | string | date task created (`yyyy-mm-dd`) |
+| dueDate      | string | date task due (`yyyy-mm-dd`) |
+| completed    | bool   | is task completed |
+
+_Example_:\
+`PUT /api/todo/6058fdff00f89713cc5cefcf`
+
+Request body:
+``` json
+{
+  "name": "task1",
+  "createdDate": "2021-01-01",
+  "dueDate": "2021-01-03",
+  "completed": true
+}
+```
+
+Response:
+
+`204 No Content`
+
+Status codes:
+
+`204 No Content`: todo task updated successfully\
+`400 Bad Request`: invalid request id or body
+
+## Delete todo task
+Delete existing todo task.\
+Endpoint: `/api/todo/{id}`\
+Method: `DELETE`
+
+_Example_:\
+`DELETE /api/todo/6058fdff00f89713cc5cefcf`
+
+Response:
+
+`204 No Content`
+
+Status codes:
+
+`204 No Content`: todo task deleted successfully\
+`400 Bad Request`: invalid request id

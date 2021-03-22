@@ -8,11 +8,11 @@ Method: `GET`
 Response body:
 | Parameter    | Type             | Description |
 | ------------ |------------------| ----------- |
-| widgetData   | `widget`         | widgets in the journal for the date range |
-| calendarData | `calendar_event` | all calendar widget data |
-| habitData    | `habit`          | all habit tracker widget data |
-| textData     | `text`           | all text widget data |
-| todoData     | `todo_task`      | all todolist widget data |
+| widgetData   | `widget[]`         | widgets in the journal for the date range |
+| calendarData | `calendar_event[]` | all calendar widget data |
+| habitData    | `habit[]`          | all habit tracker widget data |
+| textData     | `text[]`           | all text widget data |
+| todoData     | `todo_task[]`      | all todolist widget data |
 
 _Example_:\
 `GET /api/journal/2021-02-03`
@@ -53,8 +53,7 @@ Response:
 
 Status codes:
 
-`200 OK`: all widgets and associated data found and returned\
-`500 Internal Server Error`: request unsuccessful
+`200 OK`: all widgets and associated data found and returned
 
 ## Add widget
 Add widget in journal (widget data must be created separately).\
@@ -64,7 +63,7 @@ Method: `POST`
 Request body:
 | Parameter    | Type              | Description |
 | ------------ |-------------------| ----------- |
-| date         | string (ISO date) | date in the journal to add the widget to |
+| date         | string | date (`yyyy-mm-dd`) in the journal to add the widget to |
 | position     | `position`        | position of widget in journal for specified date |
 | type         | string            | type of widget (fixed values: `"todo"`, `"calendar"`, `"text"`, `"habit_tracker"`) |
 
@@ -128,8 +127,7 @@ Response:
 Status codes:
 
 `201 Created`: widget added successfully\
-`400 Bad Request`: invalid request body\
-`500 Internal Server Error`: request unsuccessful
+`400 Bad Request`: invalid request body
 
 ## Update widget
 Update widget in journal (e.g. change position).\
@@ -172,8 +170,7 @@ Response:
 Status codes:
 
 `204 No Content`: widget updated successfully\
-`400 Bad Request`: invalid request id or body\
-`500 Internal Server Error`: request unsuccessful
+`400 Bad Request`: invalid request id or body
 
 ## Delete widget
 Delete widget in journal.\
@@ -190,5 +187,4 @@ Response:
 Status codes:
 
 `204 No Content`: widget deleted successfully\
-`400 Bad Request`: invalid request id\
-`500 Internal Server Error`: request unsuccessful
+`400 Bad Request`: invalid request id

@@ -23,32 +23,32 @@ Response:
 
 ``` json
 {
-    "widgetData": [
-        {
-            "_id": "60586d12bbf8b300088c80b7",
-            "date": "2021-02-03T00:00:00.000Z",
-            "position": {
-                "row": 1,
-                "col": 1
-            },
-            "type": "todo",
-            "__v": 0
-        }
-    ],
-    "calendarData": [],
-    "habitData": [],
-    "textData": [],
-    "todoData": [
-        {
-            "completed": false,
-            "_id": "60585cde2577662678bad90b",
-            "name": "Lorem",
-            "createdDate": "2021-01-01T00:00:00.000Z",
-            "dueDate": "2021-01-01T00:00:00.000Z",
-            "__v": 0,
-            "isOverdue": true
-        }
-    ]
+  "widgetData": [
+    {
+      "_id": "60586d12bbf8b300088c80b7",
+      "date": "2021-02-03T00:00:00.000Z",
+      "position": {
+        "row": 1,
+        "col": 1
+      },
+      "type": "todo",
+      "__v": 0
+    }
+  ],
+  "calendarData": [],
+  "habitData": [],
+  "textData": [],
+  "todoData": [
+    {
+      "completed": false,
+      "_id": "60585cde2577662678bad90b",
+      "name": "Lorem",
+      "createdDate": "2021-01-01T00:00:00.000Z",
+      "dueDate": "2021-01-01T00:00:00.000Z",
+      "__v": 0,
+      "isOverdue": true
+    }
+  ]
 }
 ```
 
@@ -79,7 +79,7 @@ Response body:
 | Parameter    | Type           | Description |
 | ------------ |----------------| ----------- |
 | widget       | `widget`       | newly created widget |
-| data         | _variable_       | data associated with new widget; type depends on widget type |
+| data         | _variable_     | data associated with new widget; type depends on widget type |
 
 _Example_:\
 `POST /api/journal`
@@ -102,27 +102,27 @@ Response:
 
 ``` json
 {
-    "widget": {
-        "_id": "60586d12bbf8b300088c80b7",
-        "date": "2021-02-03T00:00:00.000Z",
-        "position": {
-            "row": 1,
-            "col": 1
-        },
-        "type": "todo",
-        "__v": 0
+  "widget": {
+    "_id": "60586d12bbf8b300088c80b7",
+    "date": "2021-02-03T00:00:00.000Z",
+    "position": {
+      "row": 1,
+      "col": 1
     },
-    "data": [
-        {
-            "completed": false,
-            "_id": "60585cde2577662678bad90b",
-            "name": "Lorem",
-            "createdDate": "2021-01-01T00:00:00.000Z",
-            "dueDate": "2021-01-01T00:00:00.000Z",
-            "__v": 0,
-            "isOverdue": true
-        }
-    ]
+    "type": "todo",
+    "__v": 0
+  },
+  "data": [
+    {
+      "completed": false,
+      "_id": "60585cde2577662678bad90b",
+      "name": "Lorem",
+      "createdDate": "2021-01-01T00:00:00.000Z",
+      "dueDate": "2021-01-01T00:00:00.000Z",
+      "__v": 0,
+      "isOverdue": true
+    }
+  ]
 }
 ```
 
@@ -194,7 +194,7 @@ Status codes:
 # Todo
 
 ## Create todo task
-Create new todo task.\
+Create new task for the todolist widget.\
 Endpoint: `/api/todo`\
 Method: `POST`
 
@@ -204,7 +204,7 @@ Request body:
 | name         | string | name of task |
 | createdDate  | string | date task created (`yyyy-mm-dd`) |
 | dueDate      | string | date task due (`yyyy-mm-dd`) |
-| completed    | bool   | initialise to false |
+| completed    | bool   | is task completed |
 
 Response body:
 | Parameter    | Type   | Description |
@@ -235,12 +235,12 @@ Response:
 
 ``` json
 {
-    "completed": false,
-    "_id": "6058fdff00f89713cc5cefcf",
-    "name": "task1",
-    "createdDate": "2021-01-01T00:00:00.000Z",
-    "dueDate": "2021-01-02T00:00:00.000Z",
-    "__v": 0
+  "completed": false,
+  "_id": "6058fdff00f89713cc5cefcf",
+  "name": "task1",
+  "createdDate": "2021-01-01T00:00:00.000Z",
+  "dueDate": "2021-01-02T00:00:00.000Z",
+  "__v": 0
 }
 ```
 
@@ -304,7 +304,7 @@ Status codes:
 # Calendar
 
 ## Create calendar event
-Create new calendar event.\
+Create new event for the calendar widget.\
 Endpoint: `/api/calendar`\
 Method: `POST`
 
@@ -312,15 +312,15 @@ Request body:
 | Parameter    | Type   | Description |
 | ------------ | ------ | ----------- |
 | name         | string | name of event |
-| startTime    | string | event start time (ISO format) |
-| endTime      | string | event end time (ISO format) |
+| startTime    | string | event start time (`yyyy-mm-ddThh:mm:ss`) |
+| endTime      | string | event end time (`yyyy-mm-ddThh:mm:ss`) |
 
 Response body:
 | Parameter    | Type   | Description |
 | ------------ | ------ | ----------- |
 | name         | string | name of new event |
-| startTime    | string | new event start time (ISO format) |
-| endTime      | string | new event end time (ISO format) |
+| startTime    | string | new event start time (`yyyy-mm-ddThh:mm:ss`) |
+| endTime      | string | new event end time (`yyyy-mm-ddThh:mm:ss`t) |
 | _id          | string | implicit database id of new event |
 | __v          | int    | version key |
 
@@ -342,11 +342,11 @@ Response:
 
 ``` json
 {
-    "_id": "60590dad00f89713cc5cefd0",
-    "name": "event1",
-    "startTime": "2020-12-31T11:00:00.000Z",
-    "endTime": "2020-12-31T23:00:00.000Z",
-    "__v": 0
+  "_id": "60590dad00f89713cc5cefd0",
+  "name": "event1",
+  "startTime": "2020-12-31T11:00:00.000Z",
+  "endTime": "2020-12-31T23:00:00.000Z",
+  "__v": 0
 }
 ```
 
@@ -364,8 +364,8 @@ Request body:
 | Parameter    | Type   | Description |
 | ------------ | ------ | ----------- |
 | name         | string | name of event |
-| startTime    | string | event start time (ISO format) |
-| endTime      | string | event end time (ISO format) |
+| startTime    | string | event start time (`yyyy-mm-ddThh:mm:ss`) |
+| endTime      | string | event end time (`yyyy-mm-ddThh:mm:ss`) |
 
 _Example_:\
 `PUT /api/calendar/60590dad00f89713cc5cefd0`
@@ -403,4 +403,227 @@ Response:
 Status codes:
 
 `204 No Content`: calendar event deleted successfully\
+`400 Bad Request`: invalid request id
+
+# Text
+
+## Create text
+Create new text data for the text widget.\
+Endpoint: `/api/text`\
+Method: `POST`
+
+Request body:
+| Parameter | Type   | Description |
+| --------- | ------ | ----------- |
+| text      | string | text content |
+| widgetId  | string | id of associated widget for text to appear in |
+
+Response body:
+| Parameter | Type   | Description |
+| --------- | ------ | ----------- |
+| text      | string | new text content |
+| widgetId  | string | id of associated widget for new text to appear in |
+| _id       | string | implicit database id of new text data |
+| __v       | int    | version key |
+
+_Example_:\
+`POST /api/text`
+
+Request body:
+``` json
+{
+  "text": "text1",
+  "widgetId": "60590f5a00f89713cc5cefd1"
+}
+```
+
+Response:
+
+`201 Created`
+
+``` json
+{
+  "_id": "60590f7000f89713cc5cefd3",
+  "text": "2021-02-03",
+  "widgetId": "60590f5a00f89713cc5cefd1",
+  "__v": 0
+}
+```
+
+Status codes:
+
+`201 Created`: text data created successfully\
+`400 Bad Request`: invalid request body
+
+## Update text
+Update existing text data.\
+Endpoint: `/api/text/{id}`\
+Method: `PUT`
+
+Request body:
+| Parameter | Type   | Description |
+| --------- | ------ | ----------- |
+| text      | string | text content |
+| widgetId  | string | id of associated widget for text to appear in |
+
+_Example_:\
+`PUT /api/text/60590f7000f89713cc5cefd3`
+
+Request body:
+``` json
+{
+  "text": "abc",
+  "widgetId": "60590f5a00f89713cc5cefd1"
+}
+```
+
+Response:
+
+`204 No Content`
+
+Status codes:
+
+`204 No Content`: text data updated successfully\
+`400 Bad Request`: invalid request id or body
+
+## Delete text
+Delete existing text data.\
+Endpoint: `/api/text/{id}`\
+Method: `DELETE`
+
+_Example_:\
+`DELETE /api/text/60590f7000f89713cc5cefd3`
+
+Response:
+
+`204 No Content`
+
+Status codes:
+
+`204 No Content`: text data deleted successfully\
+`400 Bad Request`: invalid request id
+
+# Habit tracker
+
+## Create habit
+Create new habit for the habit tracker widget.\
+Endpoint: `/api/habittracker`\
+Method: `POST`
+
+Request body:
+| Parameter      | Type     | Description |
+| -------------- | -------- | ----------- |
+| name           | string   | name of habit |
+| startDate      | string   | habit start date (`yyyy-mm-dd`) |
+| endDate        | string   | habit end date (`yyyy-mm-dd`) |
+| daysOfWeek     | string[] | days of the week the habit is active for (fixed values: `mon`, `tue`, `wed`, `thu`, `fri`, `sat`, `sun`) |
+| completedDates | string[] | dates for which the habit has been completed (`yyyy-mm-dd`) |
+
+Response body:
+| Parameter      | Type     | Description |
+| -------------- | -------- | ----------- |
+| name           | string   | name of new habit |
+| startDate      | string   | new habit start date (`yyyy-mm-dd`) |
+| endDate        | string   | new habit end date (`yyyy-mm-dd`) |
+| daysOfWeek     | string[] | days of the week the new habit is active for (fixed values: `mon`, `tue`, `wed`, `thu`, `fri`, `sat`, `sun`) |
+| completedDates | string[] | dates for which the new habit has been completed (`yyyy-mm-dd`) |
+| _id            | string   | implicit database id of habit |
+| __v            | int      | version key |
+
+_Example_:\
+`POST /api/habittracker`
+
+Request body:
+``` json
+{
+  "name": "habit1",
+  "startDate": "2021-01-01",
+  "endDate": "2022-01-01",
+  "daysOfWeek": [
+    "mon",
+    "fri"
+  ],
+  "completedDates": []
+}
+```
+
+Response:
+
+`201 Created`
+
+``` json
+{
+  "_id": "60590dad00f89713cc5cefd0",
+  "name": "habit1",
+  "startDate": "2021-01-01T00:00:00.000Z",
+  "endDate": "2022-01-01T00:00:00.000Z",
+  "daysOfWeek": [
+    "mon",
+    "fri"
+  ],
+  "completedDates": [],
+  "__v": 0
+}
+```
+
+Status codes:
+
+`201 Created`: habit created successfully\
+`400 Bad Request`: invalid request body
+
+## Update habit
+Update existing habit.\
+Endpoint: `/api/habittracker/{id}`\
+Method: `PUT`
+
+Request body:
+| Parameter      | Type     | Description |
+| -------------- | -------- | ----------- |
+| name           | string   | name of habit |
+| startDate      | string   | habit start date (`yyyy-mm-dd`) |
+| endDate        | string   | habit end date (`yyyy-mm-dd`) |
+| daysOfWeek     | string[] | days of the week the habit is active for (fixed values: `mon`, `tue`, `wed`, `thu`, `fri`, `sat`, `sun`) |
+| completedDates | string[] | dates for which the habit has been completed (`yyyy-mm-dd`) |
+
+_Example_:\
+`PUT /api/habittracker/60590dad00f89713cc5cefd0`
+
+Request body:
+``` json
+{
+  "name": "habit1",
+  "startDate": "2021-01-01",
+  "endDate": "2022-01-01",
+  "daysOfWeek": [
+    "wed",
+    "thu"
+  ],
+  "completedDates": []
+}
+```
+
+Response:
+
+`204 No Content`
+
+Status codes:
+
+`204 No Content`: habit updated successfully\
+`400 Bad Request`: invalid request id or body
+
+## Delete habit
+Delete existing habit.\
+Endpoint: `/api/habittracker/{id}`\
+Method: `DELETE`
+
+_Example_:\
+`DELETE /api/habittracker/60590dad00f89713cc5cefd0`
+
+Response:
+
+`204 No Content`
+
+Status codes:
+
+`204 No Content`: habit deleted successfully\
 `400 Bad Request`: invalid request id

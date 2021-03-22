@@ -194,7 +194,7 @@ Status codes:
 # Todo
 
 ## Create todo task
-Create new todo task data.\
+Create new todo task.\
 Endpoint: `/api/todo`\
 Method: `POST`
 
@@ -299,4 +299,108 @@ Response:
 Status codes:
 
 `204 No Content`: todo task deleted successfully\
+`400 Bad Request`: invalid request id
+
+# Calendar
+
+## Create calendar event
+Create new calendar event.\
+Endpoint: `/api/calendar`\
+Method: `POST`
+
+Request body:
+| Parameter    | Type   | Description |
+| ------------ | ------ | ----------- |
+| name         | string | name of event |
+| startTime    | string | event start time (ISO format) |
+| endTime      | string | event end time (ISO format) |
+
+Response body:
+| Parameter    | Type   | Description |
+| ------------ | ------ | ----------- |
+| name         | string | name of new event |
+| startTime    | string | new event start time (ISO format) |
+| endTime      | string | new event end time (ISO format) |
+| _id          | string | implicit database id of new event |
+| __v          | int    | version key |
+
+_Example_:\
+`POST /api/calendar`
+
+Request body:
+``` json
+{
+  "name": "event1",
+  "startTime": "2021-01-01T00:00:00",
+  "endTime": "2021-01-01T12:00:00"
+}
+```
+
+Response:
+
+`201 Created`
+
+``` json
+{
+    "_id": "60590dad00f89713cc5cefd0",
+    "name": "event1",
+    "startTime": "2020-12-31T11:00:00.000Z",
+    "endTime": "2020-12-31T23:00:00.000Z",
+    "__v": 0
+}
+```
+
+Status codes:
+
+`201 Created`: calendar event created successfully\
+`400 Bad Request`: invalid request body
+
+## Update calendar event
+Update existing calendar event.\
+Endpoint: `/api/calendar/{id}`\
+Method: `PUT`
+
+Request body:
+| Parameter    | Type   | Description |
+| ------------ | ------ | ----------- |
+| name         | string | name of event |
+| startTime    | string | event start time (ISO format) |
+| endTime      | string | event end time (ISO format) |
+
+_Example_:\
+`PUT /api/calendar/60590dad00f89713cc5cefd0`
+
+Request body:
+``` json
+{
+  "name": "event1",
+  "startTime": "2021-01-01T00:00:00",
+  "endTime": "2021-01-01T23:59:59"
+}
+```
+
+Response:
+
+`204 No Content`
+
+Status codes:
+
+`204 No Content`: calendar event updated successfully\
+`400 Bad Request`: invalid request id or body
+
+## Delete calendar event
+Delete existing calendar event.\
+Endpoint: `/api/calendar/{id}`\
+Method: `DELETE`
+
+_Example_:\
+`DELETE /api/calendar/60590dad00f89713cc5cefd0`
+
+Response:
+
+`204 No Content`
+
+Status codes:
+
+`204 No Content`: calendar event deleted successfully\
 `400 Bad Request`: invalid request id

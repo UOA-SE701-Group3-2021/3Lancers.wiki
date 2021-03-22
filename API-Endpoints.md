@@ -63,7 +63,7 @@ Method: `POST`
 Request body:
 | Parameter    | Type              | Description |
 | ------------ |-------------------| ----------- |
-| date         | string | date (`yyyy-mm-dd`) in the journal to add the widget to |
+| date         | string            | date (`yyyy-mm-dd`) in the journal to add the widget to |
 | position     | `position`        | position of widget in journal for specified date |
 | type         | string            | type of widget (fixed values: `"todo"`, `"calendar"`, `"text"`, `"habit_tracker"`) |
 
@@ -137,7 +137,7 @@ Method: `PUT`
 Request body:
 | Parameter    | Type              | Description |
 | ------------ |-------------------| ----------- |
-| date         | string (ISO date) | new date in the journal to move the widget to |
+| date         | string            | new date (`yyyy-mm-dd`) in the journal to move the widget to |
 | position     | `position`        | new position in journal for specified date to move the widget to |
 | type         | string            | new type of widget (i.e. 'todo', 'calendar', etc.) |
 

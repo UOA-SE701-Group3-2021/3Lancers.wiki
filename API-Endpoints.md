@@ -45,7 +45,8 @@ Response:
             "name": "Lorem",
             "createdDate": "2021-01-01T00:00:00.000Z",
             "dueDate": "2021-01-01T00:00:00.000Z",
-            "__v": 0
+            "__v": 0,
+            "isOverdue": true
         }
     ]
 }
@@ -118,7 +119,8 @@ Response:
             "name": "Lorem",
             "createdDate": "2021-01-01T00:00:00.000Z",
             "dueDate": "2021-01-01T00:00:00.000Z",
-            "__v": 0
+            "__v": 0,
+            "isOverdue": true
         }
     ]
 }

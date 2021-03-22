@@ -66,7 +66,7 @@ Request body:
 | ------------ |-------------------| ----------- |
 | date         | string (ISO date) | date in the journal to add the widget to |
 | position     | `position`        | position of widget in journal for specified date |
-| type         | string            | type of widget (i.e. 'todo', 'calendar', etc.) |
+| type         | string            | type of widget (fixed values: "todo", "calendar", "text", "habit_tracker") |
 
 ``` json
 position: {

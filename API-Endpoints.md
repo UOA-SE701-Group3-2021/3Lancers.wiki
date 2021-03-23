@@ -553,16 +553,16 @@ Response:
 
 ``` json
 {
-  "_id": "60590dad00f89713cc5cefd0",
-  "name": "habit1",
-  "startDate": "2021-01-01T00:00:00.000Z",
   "endDate": "2022-01-01T00:00:00.000Z",
   "daysOfWeek": [
     "mon",
     "fri"
   ],
   "completedDates": [],
-  "__v": 0
+  "_id": "6059649d92598138508e1766",
+  "name": "habit1",
+  "startDate": "2021-01-01T00:00:00.000Z",
+   "__v": 0
 }
 ```
 
@@ -586,7 +586,7 @@ Request body:
 | completedDates | string[] | dates for which the habit has been completed (`yyyy-mm-dd`) |
 
 _Example_:\
-`PUT /api/habittracker/60590dad00f89713cc5cefd0`
+`PUT /api/habittracker/6059649d92598138508e1766`
 
 Request body:
 ``` json
@@ -617,7 +617,7 @@ Endpoint: `/api/habittracker/{id}`\
 Method: `DELETE`
 
 _Example_:\
-`DELETE /api/habittracker/60590dad00f89713cc5cefd0`
+`DELETE /api/habittracker/6059649d92598138508e1766`
 
 Response:
 

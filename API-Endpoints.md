@@ -6,13 +6,13 @@ Endpoint: `/api/journal/{date}`\
 Method: `GET`
 
 Response body:
-| Parameter    | Type             | Description |
-| ------------ |------------------| ----------- |
-| widgetData   | `widget[]` (see models)         | widgets in the journal for the date range |
-| calendarData | `calendar_event[]` (see models) | all calendar widget data |
-| habitData    | `habit[]`          | all habit tracker widget data |
-| textData     | `text[]` (see models)           | all text widget data |
-| todoData     | `todo[]`      | all todolist widget data |
+| Parameter    | Type                            | Description |
+| ------------ | ------------------------------- | ----------- |
+| widgetData   | `widget[]` (data model)         | widgets in the journal for the date range |
+| calendarData | `calendar_event[]` (data model) | all calendar widget data |
+| habitData    | `habit[]`                       | all habit tracker widget data |
+| textData     | `text[]` (data model)           | all text widget data |
+| todoData     | `todo[]`                        | all todolist widget data |
 
 ``` json
 habit: {

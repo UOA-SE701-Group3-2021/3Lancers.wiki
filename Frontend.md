@@ -1,0 +1,1 @@
+This page contains details of the frontend implementation of Telos

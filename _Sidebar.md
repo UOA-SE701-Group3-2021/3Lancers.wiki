@@ -13,6 +13,7 @@
   - [Calendar](/UOA-SE701-Group3-2021/3Lancers/wiki/Calendar)
   - [Habit Tracker](/UOA-SE701-Group3-2021/3Lancers/wiki/Habit-Tracker)
   - [To-Do List](/UOA-SE701-Group3-2021/3Lancers/wiki/To-Do-List)
+- [Frontend](/UOA-SE701-Group3-2021/3Lancers/wiki/Frontend)
 - [Technologies](/UOA-SE701-Group3-2021/3Lancers/wiki/Technologies)
   - [Backend](/UOA-SE701-Group3-2021/3Lancers/wiki/Backend)
     - [API Endpoints](/UOA-SE701-Group3-2021/3Lancers/wiki/API-Endpoints)

@@ -2,6 +2,75 @@
 
 This is a collection of the meeting minutes that happened with the whole group.
 
+## 2021-03-22
+
+Present:
+
+- Andrew Huang
+- Angella Hollings
+- Benjamin Piper
+- Carrie Ng
+- Daniel Etzinger
+- Elisa Yansun
+- Evan Zhou
+- Felix Yang
+- Harpreet Singh
+- Jack Chamberlain
+- Kyle Hall
+- Kyle Zhou
+- Mahek Nangia
+- Oliver Chamberlain
+- Rawiri Hohepa
+- Siwei Yang
+- Yicheng Sun
+
+Absent:
+
+- Caelan Murch
+
+### Agenda
+
+- Discuss documentation (wiki and README which could be populated furhter), reactoring and comments (in code)
+- Discuss integration
+
+### Main points covered
+
+**Assigning list**
+
+- Adding new widgets to the widget drawer: Oliver and Harpreet
+  - Then refactoring this: Benjamin Piper
+- Refactoring and commenting (issues being: icon-widget, dashboard-widget, journal-widget)
+  - Journal: Laura Huijser
+  - Text: Jack Chamberlain
+  - Calendare: Harpreet Singh + Mahek
+  - Todo: Carrie + Evan + Angela (also still needs code contribution)
+  - Habit Tracker: Siwei & Yicheng
+- Licensing + Minutes: Benjamin
+- Bug fixes in general: Elisa
+- Frontend documentation: Daniel + Rawiri
+  - Look at the implementations??
+  - README (specify **npm ci**) and wiki
+  - People's contributions
+- Backend (to be assigned among themselves):
+  - 2 people working on Issues
+  - 1 on docs
+  - 1 on refactoring and commenting
+- Connecting the journal todo to the backend is Felix and Andy
+- REAMDE's should be just how to run it
+- Wikis are the details
+
+For any new PRs, if people don't have meaningful comments, *please try*, it's for individual grades.
+
+**Next meeting sometime on Wednesday**
+
+### Agenda for next meeting
+
+- Discuss any unfinished isseus and wrap up
+- Blitz (test code before release and submit issues for bug-fixes)
+- Make release
+- Tidy up existing issues
+- Submit
+
 ## 2021-03-21
 
 Present:

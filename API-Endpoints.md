@@ -8,11 +8,32 @@ Method: `GET`
 Response body:
 | Parameter    | Type             | Description |
 | ------------ |------------------| ----------- |
-| widgetData   | `widget[]`         | widgets in the journal for the date range |
-| calendarData | `calendar_event[]` | all calendar widget data |
+| widgetData   | `widget[]` (see models)         | widgets in the journal for the date range |
+| calendarData | `calendar_event[]` (see models) | all calendar widget data |
 | habitData    | `habit[]`          | all habit tracker widget data |
-| textData     | `text[]`           | all text widget data |
-| todoData     | `todo_task[]`      | all todolist widget data |
+| textData     | `text[]` (see models)           | all text widget data |
+| todoData     | `todo[]`      | all todolist widget data |
+
+``` json
+habit: {
+  "_id": string,
+  "date": yyyy-mm-dd,
+  "name": string,
+  "completed": bool
+}
+```
+
+``` json
+todo: {
+  "completed": bool,
+  "_id": string,
+  "name": string,
+  "createdDate": yyyy-mm-dd,
+  "dueDate": yyyy-mm-dd,
+  "__v": int,
+  "isOverdue": bool
+}
+```
 
 _Example_:\
 `GET /api/journal/2021-02-03`

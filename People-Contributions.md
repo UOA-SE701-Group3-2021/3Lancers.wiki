@@ -9,7 +9,7 @@ Throughout this project contributions will be documented via GitHub issues. Assi
 
 **Oliver Chamberlain (a-158w)** - Ideation of initial design and low-fi prototyping. Implementation of top bar and drag and drop.
 
-**Daniel Etzinger (ODE-BOY)** - Design of Habit Tracker Widget. Management of Wiki. Minor bug fixes.
+**Daniel Etzinger (ODE-BOY)** - Design of Habit Tracker Widget. Management of Wiki.
 
 **Elisa Yansun (Milk-Yan)** - Team Leader. The organisation of group meetings. Design of calendar widget. Bug fixes and minor functionality enhancements.
 
@@ -21,7 +21,7 @@ Siwei Yang (ysway)
 
 **Andy Huang (ambiyu)** - Frontend Team Lead. Implementation of drag and drop. Integration of journal widgets with backend.
 
-**Jack Chamberlain (JChamberlain28)** - Implementation of text sticky note widget. Creation and inspection of system tests.
+**Jack Chamberlain (JChamberlain28)** - Implementation of text sticky note widget. Bug Fixes. Creation and inspection of system tests. 
 
 Carrie Ng (cng822)
 

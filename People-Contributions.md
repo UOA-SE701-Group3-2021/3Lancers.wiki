@@ -23,11 +23,11 @@ Siwei Yang (ysway)
 
 **Jack Chamberlain (JChamberlain28)** - Implementation of text sticky note widget. Bug Fixes. Creation and inspection of system tests. 
 
-Carrie Ng (cng822)
+**Carrie Ng (cng822)** - Implementation of to-do list. Commenting and refactoring code.
 
 **Harpreet Singh (hsingh124)** - Implementation of the Dashboard Calendar Widget. Integration of the Widget Drawer into Journal View.
 
-Yicheng Sun (lhsunyc)
+**Yicheng Sun (lhsunyc)** - Implementation of design and functionality of Habit Tracker Widget. Fix Habit Tracker Styling
 
 Mahek Nangia (maheknangia)
 
@@ -39,7 +39,7 @@ Angela Hollings (AngelaLH)
 
 **Felix Yang (flexzy)** - Design and Implementation of backend. Integration of front and backend connection. Development of backend testing.
 
-Kyle Hall (khal745)
+**Kyle Hall (khal745)** - Design of initial backend directory structure. Implementation of Widget API endpoints.
 
 **Kyle Zhou (kyzh0)** - Definition, Implementation and Documentation of API Endpoints
 

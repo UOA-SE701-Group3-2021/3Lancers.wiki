@@ -2,6 +2,74 @@
 
 This is a collection of the meeting minutes that happened with the whole group.
 
+## 2021-03-24
+
+Present:
+
+- Andrew Huang
+- Angela Hollings
+- Benjamin Piper
+- Carrie Ng
+- Daniel Etzinger
+- Elisa Yansun
+- Evan Zhou
+- Felix Yang
+- Harpreet Singh
+- Jack Chamberlain
+- Kyle Hall
+- Kyle Zhou
+- Laura Huijser
+- Mahek Nangia
+- Oliver Chamberlain
+- Rawiri Hohepa
+- Siwei Yang
+- Yicheng Sun
+
+Absent: Caelan Murch
+
+### Agenda
+
+- Discuss any unfinished issues and wrap up
+- Blitz (test code before release and submit issues for bug-fixes)
+- Make release
+- Tidy up existing issues
+- Submit
+
+### Main points covered
+
+- Making sure the people’s contributions are completed
+  - Make sure all assigned issues are either completed, closed, unassigned, or to be completed by 12PM tomorrow.
+- Add and remove widgets status
+  - Andy says we only have adding widgets, not removing.
+  - We can reopen issue 135 saying it’s split off from issue 65
+  - Ben to unassign himself as he hasn’t contributed
+- To-do list widget issue (issue 53) to be split up as well
+- License issue to have an ongoing label to let the team know
+- Minutes issue will be closed after this meeting
+- Refactor PR for to-do list will be done tomorrow, by 12pm
+- Caelan to do his issue tonight or tomorrow, by 12pm
+- **12pm For any code PRS, 2pm for any code reviews**
+  - If those deadlines aren’t met, then people in question will be unassigned
+
+- Time for the blitz, we pull the cleanest version and test it and make issues for the next team
+  - 30 minutes
+- Won’t be releasing tonight as we’re still pending on issues and issue cleanups
+- Have people to comment on existing issues, instructing the next team on how to complete them
+  - 2 Kyles + Rawiri to be doing this
+- Create issues found in the blitz (non-struck-out)
+  - Oliver and Flynn and Jack and others
+
+**Final Submission, Release and Feature Freeze at 3PM Tomorrow.**
+
+**Wrapup:**
+
+- Code PRs to do: Carrie’s Angela’s and Caelan’s
+- Good job team 🎉
+
+### Agenda for next meeting
+
+- No meeting is planned
+
 ## 2021-03-22
 
 Present:

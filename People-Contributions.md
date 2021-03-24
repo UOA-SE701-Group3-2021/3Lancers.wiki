@@ -3,42 +3,42 @@ Throughout this project contributions will be documented via GitHub issues. Assi
 # Contributors
 
 ## Design Team
-Flynn
+Laura Huijser
 
-Ben
+Benjamin Piper
 
-Oliver
+Oliver Chamberlain
 
-Daniel
+Daniel Etzinger
 
-Elisa
+Elisa Yansun
 
 ## Frontend Team
 
-Rawiri
+Rawiri Hohepa
 
-Siwei
+Siwei Yang
 
-Andy
+Andy Huang
 
-Jack
+Jack Chamberlain
 
-Carrie
+Carrie Ng
 
-Harpreet
+Harpreet Singh
 
-Yicheng
+Yicheng Sun
 
-Mahek
+Mahek Nangia
 
-Evan
+Evan Zhou
 
 ## Backend Team
 
-Felix
+Felix Yang
 
-Kyle H
+Kyle Hall
 
-Kyle Z
+Kyle Zhou
 
-Caelan
+Caelan Murch

@@ -29,7 +29,7 @@ Siwei Yang (ysway)
 
 **Yicheng Sun (lhsunyc)** - Implementation of design and functionality of Habit Tracker Widget. Fix Habit Tracker Styling
 
-Mahek Nangia (maheknangia)
+**Mahek Nangia (maheknangia)** - Implementation, Refactoring and Commenting of Journal Calendar Widget
 
 Evan Zhou (yzho976)
 

@@ -17,7 +17,7 @@ Throughout this project contributions will be documented via GitHub issues. Assi
 
 Rawiri Hohepa (RawiriHohepa)
 
-Siwei Yang (ysway)
+**Siwei Yang (ysway)** - Implementation of Habit Tracker Journal View
 
 **Andy Huang (ambiyu)** - Frontend Team Lead. Implementation of drag and drop. Integration of journal widgets with backend.
 

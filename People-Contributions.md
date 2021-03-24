@@ -3,15 +3,15 @@ Throughout this project contributions will be documented via GitHub issues. Assi
 # Contributors
 
 ## Design Team
-Laura Huijser (lhuijser)
+**Laura Huijser (lhuijser)** - Design Team Lead. Design of To-Do list and Implementation base journal and journal navigation.
 
-Benjamin Piper (Benjamin-Piper)
+**Benjamin Piper (Benjamin-Piper)** - Implementation of WidgitDrawer, Management of Meeting Minutes, Wiki and Licence
 
-Oliver Chamberlain (a-158w)
+**Oliver Chamberlain (a-158w)** - Ideation of initial design and low-fi prototyping. Implementation of top bar and drag and drop.
 
-Daniel Etzinger (ODE-BOY)
+**Daniel Etzinger (ODE-BOY)** - Design of Habit Tracker Widget. Management of Wiki. Minor bug fixes.
 
-Elisa Yansun (Milk-Yan)
+**Elisa Yansun (Milk-Yan)** - Team Leader. The organisation of group meetings. Design of calendar widget. Bug fixes and minor functionality enhancements.
 
 ## Frontend Team
 
@@ -19,9 +19,9 @@ Rawiri Hohepa (RawiriHohepa)
 
 Siwei Yang (ysway)
 
-Andy Huang (ambiyu)
+**Andy Huang (ambiyu)** - Frontend Team Lead. Implementation of drag and drop. Integration of journal widgets with backend.
 
-Jack Chamberlain (JChamberlain28)
+**Jack Chamberlain (JChamberlain28)** - Implementation of text sticky note widget. Creation and inspection of system tests.
 
 Carrie Ng (cng822)
 
@@ -37,10 +37,10 @@ Angela Hollings (AngelaLH)
 
 ## Backend Team
 
-Felix Yang (flexzy)
+**Felix Yang (flexzy)** - Design and Implementation of backend. Integration of front and backend connection. Development of backend testing.
 
 Kyle Hall (khal745)
 
-Kyle Zhou (kyzh0)
+**Kyle Zhou (kyzh0)** - Definition, Implementation and Documentation of API Endpoints
 
 Caelan Murch (werer9)

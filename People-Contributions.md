@@ -25,7 +25,7 @@ Siwei Yang (ysway)
 
 Carrie Ng (cng822)
 
-Harpreet Singh (hsingh124)
+**Harpreet Singh (hsingh124)** - Implementation of the Dashboard Calendar Widget. Integration of the Widget Drawer into Journal View.
 
 Yicheng Sun (lhsunyc)
 

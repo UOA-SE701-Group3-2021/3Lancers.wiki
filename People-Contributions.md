@@ -15,7 +15,7 @@ Throughout this project contributions will be documented via GitHub issues. Assi
 
 ## Frontend Team
 
-Rawiri Hohepa (RawiriHohepa)
+**Rawiri Hohepa (RawiriHohepa)** - Frontend Team Lead. Implementation of dropdown widget menu and dashboard widget navigation. Organised frontend team re: assigning issues, reviewing code, answering questions about design + functionality, etc.
 
 **Siwei Yang (ysway)** - Implementation of Habit Tracker Journal View
 

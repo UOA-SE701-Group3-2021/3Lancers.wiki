@@ -1,1 +1,0 @@
-Directions for how to contribute further

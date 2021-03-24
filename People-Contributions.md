@@ -23,7 +23,7 @@ Siwei Yang (ysway)
 
 **Jack Chamberlain (JChamberlain28)** - Implementation of text sticky note widget. Bug Fixes. Creation and inspection of system tests. 
 
-**Carrie Ng (cng822)** - Implementation of to-do list. Commenting and refactoring code.
+**Carrie Ng (cng822)** - Implementation, Commenting and Refactoring of to-do list widget.
 
 **Harpreet Singh (hsingh124)** - Implementation of the Dashboard Calendar Widget. Integration of the Widget Drawer into Journal View.
 

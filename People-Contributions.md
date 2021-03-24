@@ -43,4 +43,4 @@ Throughout this project contributions will be documented via GitHub issues. Assi
 
 **Kyle Zhou (kyzh0)** - Definition, Implementation and Documentation of API Endpoints
 
-Caelan Murch (werer9)
+**Caelan Murch (werer9)** - Creation of Backend Dummy data. Presentation of backend implementation

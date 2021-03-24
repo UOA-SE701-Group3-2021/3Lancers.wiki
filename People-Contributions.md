@@ -5,7 +5,7 @@ Throughout this project contributions will be documented via GitHub issues. Assi
 ## Design Team
 **Laura Huijser (lhuijser)** - Design Team Lead. Design of To-Do list and Implementation base journal and journal navigation.
 
-**Benjamin Piper (Benjamin-Piper)** - Implementation of WidgitDrawer, Management of Meeting Minutes, Wiki and Licence
+**Benjamin Piper (Benjamin-Piper)** - Implementation of Widget Drawer, Management of Meeting Minutes, Wiki and Licence
 
 **Oliver Chamberlain (a-158w)** - Ideation of initial design and low-fi prototyping. Implementation of top bar and drag and drop.
 

@@ -33,7 +33,7 @@ Throughout this project contributions will be documented via GitHub issues. Assi
 
 **Evan Zhou (yzho976)** - Implementation, Refactoring and Commenting of Todo list Widget dashboard/full-screen view.
 
-Angela Hollings (AngelaLH)
+**Angela Hollings (AngelaLH)** - Refactoring and Commenting of ToDo Widget Dashboard View
 
 ## Backend Team
 

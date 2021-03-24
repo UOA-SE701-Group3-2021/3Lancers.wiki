@@ -33,6 +33,8 @@ Mahek Nangia (maheknangia)
 
 Evan Zhou (yzho976)
 
+Angela Hollings (AngelaLH)
+
 ## Backend Team
 
 Felix Yang (flexzy)

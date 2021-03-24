@@ -31,7 +31,7 @@ Rawiri Hohepa (RawiriHohepa)
 
 **Mahek Nangia (maheknangia)** - Implementation, Refactoring and Commenting of Journal Calendar Widget
 
-**Evan Zhou (yzho976)** - Implementation of Todo list Widget dashboard/full-screen view.
+**Evan Zhou (yzho976)** - Implementation, Refactoring and Commenting of Todo list Widget dashboard/full-screen view.
 
 Angela Hollings (AngelaLH)
 

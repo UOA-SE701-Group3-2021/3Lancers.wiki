@@ -15,6 +15,8 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 3. Run `npm run lint` to check for any problems in the code
 3. Run `npm start` to launch the application. Close the application with ctrl+c in the command prompt
 
+**Note: If you are trying to run this application on a Window's device, you MUST manually run (`npm install chokidar`) in the telos-frontend folder**
+
 # Available Scripts
 In the project directory, you can run:
 ## `npm ci`

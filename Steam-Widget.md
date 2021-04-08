@@ -7,7 +7,10 @@ The widget will take a steam vanity name and use that to retrieve a list of owne
     1. Use [this](https://steamid.io/lookup/) to lookup the 64bit id for a user
     2. `GET https://api.steampowered.com/ISteamUser/ResolveVanityURL/v1/?key=<Access Token from step 1>&vanityurl=<steam name>`
 3. Make the request to the owned games endpoint with:
-         GET https://api.steampowered.com/IPlayerService/GetOwnedGames/v1/
-         ?key=<Access Token from step 1>
-         &steamid=<steam id from step 2>
-         &include_appinfo=true
+```
+GET https://api.steampowered.com/IPlayerService/GetOwnedGames/v1/
+?key=<Access Token from step 1>
+&steamid=<steam id from step 2>
+&include_appinfo=true
+```
+- Note: This will only get owned games for the person who generated the API key, their friends, and public steam profiles

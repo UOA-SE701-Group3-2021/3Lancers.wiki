@@ -11,3 +11,4 @@ Lo-fi prototypes were either sketches or mocks on the computer, and hi-fi protot
 - [Habit Tracker](./Habit-Tracker)
 - [To-Do List](./To-Do-List)
 - [Steam Widget](./Steam-Widget)
+- [Clock Widget](./Clock-Widget)

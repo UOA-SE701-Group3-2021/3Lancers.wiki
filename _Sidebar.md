@@ -15,6 +15,7 @@
   - [To-Do List](/UOA-SE701-Group3-2021/3Lancers/wiki/To-Do-List)
   - [Steam Widget](./Steam-Widget)
   - [Youtube Widget](./Youtube-Widget)
+  - [Clock Widget](./Clock-Widget)
 - [Technologies](/UOA-SE701-Group3-2021/3Lancers/wiki/Technologies)
   - [Frontend](/UOA-SE701-Group3-2021/3Lancers/wiki/Frontend)
   - [Backend](/UOA-SE701-Group3-2021/3Lancers/wiki/Backend)

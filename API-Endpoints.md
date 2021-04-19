@@ -661,7 +661,7 @@ _Example_:\
 
 Response: 
 
-`200 Game widget created`: Game library retrieved and returned successfully\
+`200 Game widget created`: Game library retrieved and returned successfully
 
 Status codes:
 

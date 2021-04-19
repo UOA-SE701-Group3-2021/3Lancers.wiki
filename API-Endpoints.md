@@ -652,6 +652,7 @@ Status codes:
 # Steam games widget
 
 ## Get steam library
+Use the given username to retrieve their game library\
 Endpoint: `/api/steam/`\
 Method: `GET`
 
@@ -660,10 +661,26 @@ _Example_:\
 
 Response: 
 
-`200 No Content`: Data retrieved successfully\
+`200 Game widget created`: Game library retrieved and returned successfully\
 
 Status codes:
 
-`200 No Content`: Data retrieved successfully\
-`404 Malformed Request`: SteamVanity query parameter is invalid\
+`200 Game widget created`: Game library retrieved and returned successfully\
+`400 Malformed Request`: SteamVanity query parameter is invalid\
+`404 Username not found`: Invalid username\
+`404 No games found for given username`: Profile may be private\
 `500 Error`: No steam key found in environment
+
+# Health check
+Endpoint: `/api/steam/ping`
+Method: `GET`
+
+_Example_:\
+`GET /PING`
+
+Response:
+`200 Ok`
+
+Status codes:
+
+`200 Ok`

@@ -672,7 +672,7 @@ Status codes:
 `500 Error`: No steam key found in environment
 
 ## Health check
-Check status of API
+Check status of API\
 Endpoint: `/api/steam/ping`\
 Method: `GET`
 

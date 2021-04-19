@@ -648,3 +648,22 @@ Status codes:
 
 `204 No Content`: habit deleted successfully\
 `400 Bad Request`: invalid request id
+
+# Steam games widget
+
+## Get steam library
+Endpoint: `/api/steam/`\
+Method: `GET`
+
+_Example_:\
+`GET /api/steam?steamVanity=CyberDeath11111`
+
+Response: 
+
+`200 No Content`: Data retrieved successfully\
+
+Status codes:
+
+`200 No Content`: Data retrieved successfully\
+`404 Malformed Request`: SteamVanity query parameter is invalid\
+`500 Error`: No steam key found in environment

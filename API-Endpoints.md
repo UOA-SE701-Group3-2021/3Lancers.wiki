@@ -671,8 +671,9 @@ Status codes:
 `404 No games found for given username`: Profile may be private\
 `500 Error`: No steam key found in environment
 
-# Health check
-Endpoint: `/api/steam/ping`
+## Health check
+Check status of API
+Endpoint: `/api/steam/ping`\
 Method: `GET`
 
 _Example_:\

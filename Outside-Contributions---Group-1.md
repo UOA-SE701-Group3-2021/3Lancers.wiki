@@ -1,6 +1,7 @@
 ## Team Alex
 * Created the Steam Widget to track the games that you want to play
 * Theming fixes and changes
+* Widget Deletion
 * Logo creation
 * Habit Tracker added to the journal view
 * Miscellaneous bug fixes

@@ -15,6 +15,8 @@
 ## Team Nate
 * Created the YouTube Widget to play videos or music
 * Theming fixes and changes
+* Created two scripts that initialised the Calendar, and the Habit Tracker dummy data in MongoDB   
 * Miscellaneous bug fixes
+
 
 ## Team Michael

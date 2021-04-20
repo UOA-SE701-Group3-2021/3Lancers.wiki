@@ -9,6 +9,7 @@
 - [Code of Conduct](/UOA-SE701-Group3-2021/3Lancers/wiki/Code-of-Conduct)
 - [Team Agreement](/UOA-SE701-Group3-2021/3Lancers/wiki/Team-Agreement)
 - [People Contributions](/UOA-SE701-Group3-2021/3Lancers/wiki/People-Contributions)
+  - [Outside Contributions: Group 1](/UOA-SE701-Group3-2021/3Lancers/wiki/Outside-Contributions---Group-1)
 - [Widgets](./Widgets)
   - [Calendar](/UOA-SE701-Group3-2021/3Lancers/wiki/Calendar)
   - [Habit Tracker](/UOA-SE701-Group3-2021/3Lancers/wiki/Habit-Tracker)

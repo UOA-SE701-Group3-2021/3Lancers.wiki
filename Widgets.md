@@ -12,3 +12,4 @@ Lo-fi prototypes were either sketches or mocks on the computer, and hi-fi protot
 - [Steam Widget](./Steam-Widget)
 - [Clock Widget](./Clock-Widget)
 - [YouTube Widget](./Youtube-Widget)
+- [Weather Widget](./Weather-Widget)

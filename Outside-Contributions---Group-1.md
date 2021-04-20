@@ -8,5 +8,8 @@
 ## Team David
 
 ## Team Nate
+* Created the YouTube Widget to play videos or music
+* Theming fixes and changes
+* Miscellaneous bug fixes
 
 ## Team Michael

@@ -6,7 +6,6 @@ Lo-fi prototypes were either sketches or mocks on the computer, and hi-fi protot
 
 ## Documentation on the widgets and designs can be found as follows:
 
-- Telos Icon (WIP)
 - [Calendar Widget](./Calendar)
 - [Habit Tracker](./Habit-Tracker)
 - [To-Do List](./To-Do-List)

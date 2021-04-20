@@ -6,6 +6,11 @@
 * Miscellaneous bug fixes
 
 ## Team David
+* Dashboard Todo bug fixes
+* Implemented functionality for multiple habit trackers
+* Implemented clock widget
+* UX, CSS and styling adjustments
+* Miscellaneous bug fixes
 
 ## Team Nate
 * Created the YouTube Widget to play videos or music

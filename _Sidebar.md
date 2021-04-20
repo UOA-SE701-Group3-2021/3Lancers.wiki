@@ -17,6 +17,7 @@
   - [Steam Widget](./Steam-Widget)
   - [Youtube Widget](./Youtube-Widget)
   - [Clock Widget](./Clock-Widget)
+  - [Weather Widget](./Weather-Widget)
 - [Technologies](/UOA-SE701-Group3-2021/3Lancers/wiki/Technologies)
   - [Frontend](/UOA-SE701-Group3-2021/3Lancers/wiki/Frontend)
   - [Backend](/UOA-SE701-Group3-2021/3Lancers/wiki/Backend)

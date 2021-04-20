@@ -21,3 +21,7 @@
 
 
 ## Team Michael
+* Implemented Dashboard view API
+* Implemented Weather widget
+* Changed calendar size to accommodate pop up window
+* Implemented Todo list widget

@@ -1,8 +1,8 @@
 # Weather Widget
 A simple weather widget that displays the weather at the user's current location.
 Lo-fi prototype: 
-![](https://discord.com/channels/815501199763177503/817256239984934932/834008564963999794)<br>
+[Imgur](https://i.imgur.com/SnoIHc1.png)
 Hi-fi prototype: 
-![](https://discord.com/channels/815501199763177503/817256239984934932/834008027240988732)<br>
+[Imgur](https://i.imgur.com/b0hVL9l.png)
 # Design Intention
 The weather widget allows the user to place it on a page where they can quickly see the current weather and plan their day.
